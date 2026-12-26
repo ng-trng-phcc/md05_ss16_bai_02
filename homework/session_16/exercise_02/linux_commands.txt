@@ -1,0 +1,24 @@
+Các lệnh đã thực hiện (không bao gồm nội dung tạo tệp):
+cat /etc/os-release
+git --version
+gh --version
+gh auth status
+gh api user --jq .login
+java -version
+mvn --version
+free -h
+df -h /home/white_ember/DevOps-Lab
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_01 status --porcelain
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_01 rev-parse HEAD
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_01 archive 7422f941812136456c0ab88e493a3ca27d137a2c pom.xml src
+# Trích snapshot vào workspace riêng; không sao chép .git, target hoặc evidence cũ.
+mvn -o -Dmaven.repo.local=/tmp/ss16ex02-maven-cache clean package
+# dependency:tree offline thiếu plugin; chạy lại với cache riêng và mạng:
+mvn -Dmaven.repo.local=/tmp/ss16ex02-maven-cache org.apache.maven.plugins:maven-dependency-plugin:3.8.1:tree -Dincludes=ch.qos.logback:logback-classic,ch.qos.logback:logback-core
+unzip -l target/logging-profile-demo.jar
+scripts/verify-rolling-logs.sh
+# Script dùng timeout 120s, profile prod, 30000 event payload 1024 và parser đọc tuần tự; xem docs/evidence/run-details.txt để biết lệnh đầy đủ.
+# Kiểm tra inventory, SHA-256, trích đoạn và liên tục event bằng scripts/analyze-rolling-logs.py.
+
+# hyprctl output create headless; Vim/Kitty đọc cấu hình và kết quả thật; grim chụp riêng hình học cửa sổ.
+# hyprctl output remove HEADLESS-2; kiểm tra PNG, SHA-256 và audit dữ liệu nhạy cảm.

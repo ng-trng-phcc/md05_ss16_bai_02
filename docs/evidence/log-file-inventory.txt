@@ -1,0 +1,5 @@
+app-2026-12-26.0.log: 10486626 bytes (10.001 MiB); events=9338; first=1; last=9338
+app-2026-12-26.1.log: 10486259 bytes (10.000 MiB); events=9330; first=9339; last=18668
+app-2026-12-26.2.log: 10485796 bytes (10.000 MiB); events=9329; first=18669; last=27997
+app.log: 2251372 bytes (2.147 MiB); events=2003; first=27998; last=30000
+Total: 33710053 bytes

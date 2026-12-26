@@ -1,0 +1,14 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+RUNTIME appender=RollingFileAppender policy=SizeAndTimeBasedRollingPolicy pattern=logs/verification-Dd7ddR/app-%d{yyyy-MM-dd}.%i.log maxHistory=30 cleanupOnStart=false root=INFO com.example=INFO statusErrors=0
+LOGBACK_STATUS Archive files will be limited to [10 MB] each.
+WORKLOAD starting events=30000 payload-size=1024
+WORKLOAD complete events=30000

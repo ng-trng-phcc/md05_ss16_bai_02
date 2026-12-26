@@ -1,0 +1,5 @@
+run directory: logs/verification-Dd7ddR
+start: 2026-12-26T19:09:00+07:00
+command: java -jar target/logging-profile-demo.jar --spring.profiles.active=prod --demo.rotation.enabled=true --demo.rotation.events=30000 --demo.rotation.payload-size=1024 --demo.rotation.log-dir=logs/verification-Dd7ddR
+exit status: 0
+end: 2026-12-26T19:09:02+07:00

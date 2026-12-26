@@ -1,0 +1,12 @@
+Application execution: PASS
+RollingFileAppender configuration: PASS
+SizeAndTimeBasedRollingPolicy runtime: PASS
+Maximum file size: 10MB = 10485760 bytes
+Archive retention: 30 daily periods; cleanup on start: false
+Active app.log: PASS
+Multiple indexed daily archives: PASS (3)
+Archive sizes near 10 MiB: PASS
+Event continuity: PASS (expected=30000, recovered=30000, unique=30000, missing=0, duplicates=0, unexpected=0)
+Active file receives final event: PASS
+Runtime 30-day retention deletion: NOT EMPIRICALLY VERIFIED
+Overall verification: PASS
