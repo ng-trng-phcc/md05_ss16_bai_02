@@ -22,3 +22,6 @@ scripts/verify-rolling-logs.sh
 
 # hyprctl output create headless; Vim/Kitty đọc cấu hình và kết quả thật; grim chụp riêng hình học cửa sổ.
 # hyprctl output remove HEADLESS-2; kiểm tra PNG, SHA-256 và audit dữ liệu nhạy cảm.
+
+# Đã tạo và đẩy repository sau audit:
+gh repo create ng-trng-phcc/md05_ss16_bai_02 --public --source . --remote origin --push
